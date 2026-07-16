@@ -1,7 +1,9 @@
 .*
 !.gitignore
 !.github
-!.eslintrc
 !.prettierrc
+!.prettierignore
 node_modules
 *.log
+.tgcloud/
+node_modules/
